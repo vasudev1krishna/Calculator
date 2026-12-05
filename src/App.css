@@ -1,0 +1,24 @@
+.calculator {
+  width: 240px;
+  margin: 50px auto;
+}
+
+.display {
+  color: black;
+  padding: 15px;
+  font-size: 1.2rem;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+button {
+  padding: 15px;
+  font-size: 1rem;
+  cursor: pointer;
+}
